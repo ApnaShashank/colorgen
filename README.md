@@ -1,38 +1,50 @@
-# Colorgen — The Ultimate Color Palette Generator
+# palettex-react
 
-**Colorgen** is a modern, high-performance color palette generator and explorer built for professional designers and developers. It allows you to discover, search, and save beautiful color combinations for your next big project.
+`colorgen` is a web application by Shashank Gupta. This README describes what is actually in the repository — see the file list below.
+
+## What it does
+
+This repository contains the source code for palettex-react. The details below are taken from the files in this repo.
 
 ## Features
-- **Smart Discovery**: Explore hundreds of curated color palettes.
-- **Advanced Search**: Find palettes by name, hex code, or style.
-- **Style Filtering**: Filter palettes by vibes like Neon, Pastel, Vintage, and more.
-- **Favorites**: Save your favorite palettes for later use.
-- **SEO Optimized**: Built with performance and SEO best practices.
 
-## Tech Stack
-- [React](https://reactjs.org/)
-- [Vite](https://vitejs.dev/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [Phosphor Icons](https://phosphoricons.com/)
+- Static assets live in `public/`
+- Source code lives in `src/`
 
-## Local Development
+## Tech stack
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
+- React
+- react-router-dom
+- @eslint/js
+- @vitejs/plugin-react
+- autoprefixer
+- eslint
+- eslint-plugin-react-hooks
+- eslint-plugin-react-refresh
+- globals
+- postcss
 
-2. Start the development server:
-   ```bash
-   npm run dev
-   ```
+## How to run
 
-3. Open in browser:
-   `http://localhost:5173`
+```bash
+npm install
+npm run dev
+```
 
-## Deployment
-The project is optimized for deployment on [Vercel](https://vercel.com).
-Live URL: [https://colorgen.vercel.app](https://colorgen.vercel.app)
+## Project structure
 
----
-© 2026 Colorgen. Powered by Colorgen Engine.
+- `.gitignore`
+- `README.md`
+- `eslint.config.js`
+- `index.html`
+- `package-lock.json`
+- `package.json`
+- `postcss.config.js`
+- `public/`
+- `src/`
+- `tailwind.config.js`
+- `vite.config.js`
+
+## Author
+
+Shashank Gupta — GitHub: https://github.com/ApnaShashank · Portfolio: https://shashankqoder.vercel.app
